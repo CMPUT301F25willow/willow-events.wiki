@@ -49,13 +49,14 @@
 |Logs when a user signs up for event or waitlist|Waitlist|
 |Update event status based on criteria such as registration deadlines and entrant capacity|Event|
 |Triggers waitlist selection procdure on organizer's discression | WaitlistSelectionManager|
-|Handles logic on notification sendouts to entrants on specific status on organizer's discretion||
+|Allows organizer to modify waitlist and event capacity||
+| Triggers notification sendouts to entrants based on event status on organizer's discretion||
 
 ### Event
 | Responsibility   |  Collaborators |
 | :---             | :---           |
 | Contain description of event, poster representation, interests and registration period|Admin|
-| Containins who is organizer and list of entrants | Organizer |
+| Contains who is organizer and list of entrants | Organizer |
 | Contains which entrants have cancelled and which have been chosen from waitlist |EntrantProfile|
 | Contains which entrants are enrolled ||
 
@@ -84,8 +85,10 @@
 |Has status on whether or not entrants can sign up for the waitlist i.e. Capacity| Organizer |
 
 ### WaitlistManager
-|Allows/bans registration based on the status/capacity of the waitlist|WaitlistRegistration|
-||Organizer|
+| Responsibility | Collaborators |
+| :--- | :--- |
+|Allows/bans registration of waitlist based on the status/capacity of the waitlist|WaitlistRegistration|
+| |Waitlist|
 
 ### WaitlistOffer
 | Responsibility   |  Collaborators |
