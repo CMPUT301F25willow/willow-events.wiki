@@ -16,14 +16,10 @@
 <img width="521" height="912" alt="Screenshot 2025-10-20 101234" src="https://github.com/user-attachments/assets/46a508c3-a3b7-4b21-b04e-f8c844d47845" />
 <img width="526" height="929" alt="Screenshot 2025-10-20 101215" src="https://github.com/user-attachments/assets/df906d4d-a368-431e-b6c2-f9245f285d99" />
 <h3> EVENT DETAILS PAGE </h3>
-<body> Haven't joined the event : <br></body>
-<img width="418" height="758" alt="Screenshot 2025-10-20 113543" src="https://github.com/user-attachments/assets/a8382523-b568-4c7b-9a91-3b24c96179fe" />
-<body><br> Joined the event : <br></body>
-<img width="427" height="747" alt="Screenshot 2025-10-20 113530" src="https://github.com/user-attachments/assets/4642034b-ca0b-4f63-95c9-864bf14d0c92" />
-<h3> SCANNING A QR CODE </h3>
-<body>Also demonstrates how the UI changes depending on whether you are chosen for the event <br></body>
-<img width="420" height="750" alt="Screenshot 2025-10-20 113514" src="https://github.com/user-attachments/assets/ad64d901-1af8-4b30-9945-b4076f5d5937" />
-<img width="422" height="746" alt="Screenshot 2025-10-20 113455" src="https://github.com/user-attachments/assets/393ed954-283f-43e2-9fcb-d939599f0b87" />
+<img width="562" height="1001" alt="Screenshot 2025-10-20 213101" src="https://github.com/user-attachments/assets/63066748-3eee-42a1-ba33-20f03ff6ad6e"/>
+<img width="565" height="1004" alt="Screenshot 2025-10-20 213126" src="https://github.com/user-attachments/assets/9125e390-c77b-4eb7-b588-7a6b88d19d61"/>
+<img width="585" height="1013" alt="Screenshot 2025-10-20 213152" src="https://github.com/user-attachments/assets/94730ade-2722-466c-9069-0f4de1b99e50"/>
+<img width="572" height="1012" alt="Screenshot 2025-10-20 213219" src="https://github.com/user-attachments/assets/80b84737-0d63-4bbf-b344-a8ee453afe26"/>
 <h1> ADMIN USER </h1>
 <h3> HOME PAGE </h3>
 <h1> Organizer </h1>
