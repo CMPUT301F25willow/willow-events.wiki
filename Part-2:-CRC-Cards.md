@@ -114,7 +114,7 @@
 ### EventModificationView
 | Responsibility   |  Collaborators |
 | :---             | :---           |
-| Display option for organizer to update the event poster|Organizer|
+| Display option for organizer to update the event poster, name, and location|Organizer|
 | Display fields for organizer to modify waitlist and event capacity|EventController|
 | Display clickable option to go back to MainOrganizerView| MainOrganizerView|
 | Display clickable option to go to WaitlistView which contains more options|WaitListView|
@@ -183,7 +183,7 @@
 | Displays buttons for organizer to send out notifications to users | NotificationController |
 | Display all entrants in the Event to send out notifications if desired | Organizer |
 | Display all entrants that were cancelled in event to send out notifications if desired | EventController |
-| Display all entrants that are on the waitling list and give option to send notification | |
+| Display all entrants that are on the waitling list and give option to send notification | WaitingListView|
 | Organizer can select specific entrant to receive a particular notification ||
 
 ###EventHistoryList
@@ -279,8 +279,8 @@
 | :---             | :---           |
 |Clickable option to go back to MainOrganizerView page|MainOrganizerView|
 |Clickable option to go to EventModificationView page|EventModificationView|
-|Display clickable options to view waitinglist, invitedlist, enrolled lsit, cancelledlist|WaitingList|
-|Display option to send notifications to one of the above lists|NotificationController|
+|Display clickable options to view waitinglist, invitedlist, enrolled lsit, cancelledlist|WaitList|
+|Display option to send notifications to one of the above lists|SendNotificationController|
 
 ## ADMINISTRATOR
 
