@@ -20,11 +20,9 @@
 <img width="520" height="950" alt="Screenshot 2025-10-20 213126" src="https://github.com/user-attachments/assets/9125e390-c77b-4eb7-b588-7a6b88d19d61"/>
 <img width="520" height="950" alt="Screenshot 2025-10-20 213152" src="https://github.com/user-attachments/assets/94730ade-2722-466c-9069-0f4de1b99e50"/>
 <img width="520" height="950" alt="Screenshot 2025-10-20 213219" src="https://github.com/user-attachments/assets/80b84737-0d63-4bbf-b344-a8ee453afe26"/>
-<h1> ADMIN USER </h1>
+<h1> ORGANIZER </h1>
 <h3> HOME PAGE </h3>
-<h1> Organizer </h1>
-<h3> HOME PAGE </h3>
-<img width="359" height="633" alt="Screenshot 2025-10-20 021147" src="https://github.com/user-attachments/assets/a4ee592b-cdf6-4505-850b-42d2a2e7e2ae" />
+<img width="414" height="740" alt="Screenshot 2025-10-20 221730" src="https://github.com/user-attachments/assets/27e3fc10-f8e1-4610-ac53-8d934ac7c76d" />
 <h3> EVENT DETAILS PAGE </h3>
 <img width="417" height="738" alt="Screenshot 2025-10-20 201832" src="https://github.com/user-attachments/assets/8b765c6c-0422-4bba-b551-a1014fa7a323" />
 <img width="455" height="800" alt="Screenshot 2025-10-20 172244" src="https://github.com/user-attachments/assets/524e76ed-55a0-47f7-91c6-80f6369d18af" />
@@ -35,3 +33,6 @@
 <img width="379" height="450" alt="Screenshot 2025-10-20 212415" src="https://github.com/user-attachments/assets/60669bfe-7cef-4b0c-9111-36b06ada0aff" />
 <img width="464" height="263" alt="Screenshot 2025-10-20 221011" src="https://github.com/user-attachments/assets/f0716932-ae4a-4705-9e79-a48966c3d283" />
 
+
+<h1> ADMIN USER </h1>
+<h3> HOME PAGE </h3>
