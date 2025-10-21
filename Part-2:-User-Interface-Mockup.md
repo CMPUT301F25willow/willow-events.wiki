@@ -46,22 +46,22 @@
 <body> <br>If they click on an event, this is what they will see<br> </body>
 <img width="458" height="822" alt="Screenshot 2025-10-21 122032" src="https://github.com/user-attachments/assets/6095ea39-4acd-4576-a730-8d4be7153f4f" />
 <body> <br>If they click "see list" under "waitlist", this is what they will see<br> </body>
-<img width="455" height="800" alt="Screenshot 2025-10-20 172244" src="https://github.com/user-attachments/assets/524e76ed-55a0-47f7-91c6-80f6369d18af" />
+<img width="455" height="758" alt="Screenshot 2025-10-20 172244" src="https://github.com/user-attachments/assets/7d3f5c82-3761-4710-a807-6bdecf3895ca" />
 <body> <br>If they click "see where entrants joined from", this is what they will see<br> </body>
-<img width="387" height="683" alt="Screenshot 2025-10-20 160049" src="https://github.com/user-attachments/assets/4dd99846-a333-43ef-8896-5b9269108dfe" />
+<img width="387" height="649" alt="Screenshot 2025-10-20 160049" src="https://github.com/user-attachments/assets/1d4c4c63-7899-40cd-a08c-5616d66354a9" />
 <body> <br>If they click "send invitation", this is what they will see<br> </body>
-<img width="490" height="180" alt="Screenshot 2025-10-20 195219" src="https://github.com/user-attachments/assets/a2b31867-aaff-446d-978f-7fa58ecbcc61" />
+<img width="985" height="301" alt="Screenshot 2025-10-20 195219" src="https://github.com/user-attachments/assets/14c55122-2322-4f44-abca-f95a3e148181" />
 <body> <br>If they click "send notification" under "waitlist", this is what they will see<br> </body>
-<img width="512" height="279" alt="Screenshot 2025-10-20 174528" src="https://github.com/user-attachments/assets/92a1d4ee-09f1-4d47-8da4-2fe9d02d7e01" />
+<img width="1075" height="436" alt="Screenshot 2025-10-20 185459" src="https://github.com/user-attachments/assets/dee187fb-37a0-4730-9ad3-0192e201d91a" />
 <h3> EVENT INFO PAGE </h3>
 <body>If they are viewing an event and click "info" at the top, this is what they will see<br> </body>
 <img width="421" height="752" alt="Screenshot 2025-10-20 223210" src="https://github.com/user-attachments/assets/bd3b7f92-83a1-4f59-a37b-3f42cc6718f2" />
 <body> <br>If they enable geolocation requirement by clicking the checkbox, this is what they will see<br> </body>
 <img width="421" height="748" alt="Screenshot 2025-10-20 223338" src="https://github.com/user-attachments/assets/fe99c0b9-73e4-4bc1-9fca-5beea7be4642" />
 <body> <br>If they click "show QR code", this is what they will see<br> </body>
-<img width="379" height="450" alt="Screenshot 2025-10-20 212415" src="https://github.com/user-attachments/assets/60669bfe-7cef-4b0c-9111-36b06ada0aff" />
+<img width="379" height="420" alt="Screenshot 2025-10-20 212415" src="https://github.com/user-attachments/assets/99688cde-c4c1-4eda-8afc-8d3cd795a55e" />
 <body> <br>From viewing an event, if they click the pencil on the  second bar from the top, this is what they will see<br> </body>
-<img width="464" height="263" alt="Screenshot 2025-10-20 221011" src="https://github.com/user-attachments/assets/f0716932-ae4a-4705-9e79-a48966c3d283" />
+<img width="464" height="214" alt="Screenshot 2025-10-20 221011" src="https://github.com/user-attachments/assets/7b0c97dd-0535-4720-bccd-b19bfd56e169" />
 <h1> ADMIN USER </h1>
 <h3> HOME PAGE </h3>
 <body> <br>When an admin logs in, this is what they will see<br> </bosy>
