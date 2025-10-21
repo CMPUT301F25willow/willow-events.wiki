@@ -52,3 +52,12 @@
 
 <h1> ADMIN USER </h1>
 <h3> HOME PAGE </h3>
+<img width="497" height="871" alt="Screenshot 2025-10-21 120133" src="https://github.com/user-attachments/assets/9428cf49-f226-4bcd-a7d4-7edc77e51ad1" />
+<img width="488" height="861" alt="Screenshot 2025-10-21 122844" src="https://github.com/user-attachments/assets/0a96dc31-fe3d-40be-ad19-b94cb46e0c4c" />
+<img width="462" height="811" alt="Screenshot 2025-10-21 134805" src="https://github.com/user-attachments/assets/eb3d7716-57f2-4cc2-9c67-8ee99d7463ca" />
+<img width="467" height="827" alt="Screenshot 2025-10-21 130459" src="https://github.com/user-attachments/assets/c0110f64-d25e-45b8-9af8-99913ce5d70d" />
+
+<h1> FLOWCHART </h1>
+<img width="843" height="1067" alt="willow-storyboard-flowchart" src="https://github.com/user-attachments/assets/9454cb5a-4220-414c-ad11-9e86480fcb17" />
+
+
