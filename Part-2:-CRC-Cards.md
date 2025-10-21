@@ -98,6 +98,16 @@
 |Scrollable and clickable list of this.organizer created events to modify|EventCreationView|
 ||CreatedEventList|
 ||EventModificationView|
+||NotificationListView|
+
+### MainAdministratorView
+| Responsibility   |  Collaborators |
+| :---             | :---           |
+|Displays option to go to notifications, profile, imagelist, event list, user profile list, mainadministratorview| NotificationLogView|
+||ManageProfilesActivity|
+||ManageEventActivities|
+||ManageImageActivity|
+||NotificationController|
 
 ## EVENTS
 ### EventCreationView
@@ -294,15 +304,18 @@
 | :---             | :---           |
 | Option to browse profiles |UserProfileController|
 | Select which profiles to delete |Administrator|
-| Has button or functionality for administrator to delete selected organizer / user profile ||
+| Has button or functionality for administrator to delete selected organizer / user profile |MainAdministratorView|
+|Displays option to go to notifications, imagelist, event list, user profile list, mainadministratorview|
 
 ### ManageEventsActivity
 | Responsibility   |  Collaborators |
 | :---             | :---           |
 | Display all events including the corresponding organizer for the event|EventController|
 | Provide option to delete a selected event |Event|
+|Displays option to go to notifications, profile, imagelist, user profile list, mainadministratorview|MainAdministratorView|
 ||Administrator|
 ||Organizer|
+
 
 ### ManageImagesActivity
 | Responsibility   |  Collaborators |
@@ -310,6 +323,7 @@
 |Retrieve all images uploaded from organizer |ImageController|
 |Display which corresponding event and author (organizer) for the image| Organizer |
 |Display option to remove image if necessary|Image|
+|Displays option to go to notifications, profile, event list, user profile list, mainadministratorview|MainAdministratorView|
 ||Event|
 
 ## NOTIFICATIONS
@@ -340,6 +354,12 @@
 | Responsibility   |  Collaborators |
 | :---             | :---           |
 | Stores which users opted in to receive notifications | User |
+
+### NotificationListView
+| Responsibility   |  Collaborators |
+| :---             | :---           |
+| Displays all notifications sent to entarnts by organizers | NotificationLogDB|
+|Option to go back to main menu|MainAdministratorView|
 
 ## IMAGES
 ### Image
