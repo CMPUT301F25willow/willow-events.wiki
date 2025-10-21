@@ -83,23 +83,20 @@
 | Responsibility   |  Collaborators |
 | :---             | :---           |
 | Display scrollable event list with details for each (image, name, date) |Event|
-| Display button to view event history |Entrant|
-| Display button to view events (not participating)|AllEventList|
-| Display button to view all events regardless of participation|EventHistoryList|
-| Display button to go to entrant profile details |AvailableEventList|
-| Display button to view notifications||
-| Display button to filter events -> Display categories of events||
+| Display clickable button to view event history |Entrant|
+| Display clickable button to view events (not participating)|AllEventList|
+| Display clickable button to view all events regardless of participation|EventHistoryList|
+| Display clickable button to go to entrant profile details |AvailableEventList|
+| Display clickable button to view notifications|UserProfileView|
+| Display clickable button to filter events -> Display categories of events||
 
-### MainEntrantController
+### MainOrganizerView
 | Responsibility   |  Collaborators |
 | :---             | :---           |
-|Scrollable Event List (all types) is clickable and changes view to eventEntrantView|Entrant|
-|Clickable button to change current event list to event history list |UserProfileView|
-|Clickable button to change current event list to available event list|EventDB|
-|Clickable button to change current event list to all events |UserProfileView|
-|Clickable button to filter event list by category||
-|Clickable notification button to view notifications ||
-|Clickable profile button to change to UserProfileView||
+|Display clickable button to go to UserProfileView|Organizer|
+|Display option to create event via EventCreationView|UserProfileView|
+|Scrollable and clickable list of this.organizer created events|EventCreationView|
+||CreatedEventList|
 
 ## EVENTS
 ### EventCreationView
@@ -189,6 +186,12 @@
 |stores events an entrant has joined in |Entrant|
 | |event|
 
+### CreatedEventList
+| Responsibility   |  Collaborators |
+| :---             | :---           |
+|List of events created by an organizer|Organizer|
+||Event|
+
 ###AllEventList
 | Responsibility   |  Collaborators |
 | :---             | :---           |
@@ -208,7 +211,9 @@
 |contains events based on given parameters/keywords |Event|
 | |EventDB|
 
-###FilterEventController
+### FilterEventController
+| Responsibility   |  Collaborators |
+| :---             | :---           |
 |Ability to give keyword to then add or remove events to the FilteredEventList|FilteredEventList|
 ||MainEntrantView|
 
