@@ -76,6 +76,19 @@
 | View all notification history |NotificationLogView|
 | View and delete posters/images|ManageImagesActivity|
 
+## MAIN MENU
+
+### MainEntrantView
+| Responsibility   |  Collaborators |
+| :---             | :---           |
+| Display scrollable event list with details (image, name, date) |Event|
+| Display button to view event history |Entrant|
+| Display button to view events (not participating)|EventDB|
+| Display button to view all events regardless of participation||
+| Display button to go to profile details ||
+| Display button to view notifications||
+| Display button to filter events -> Display categories of events||
+
 ## EVENTS
 ### EventCreationView
 | Responsibility   |  Collaborators |
