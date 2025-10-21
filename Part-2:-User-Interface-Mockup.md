@@ -38,7 +38,7 @@
 <img width="354" height="667" alt="Screenshot 2025-10-20 230117" src="https://github.com/user-attachments/assets/3f4024b3-cc9f-40b3-81aa-bf927ca97a55" />
 <img width="342" height="661" alt="Screenshot 2025-10-20 230518" src="https://github.com/user-attachments/assets/05e59ad8-3e19-483b-840d-aa295ebc9fb3" />
 <h3> EVENT ENTRANTS PAGE </h3>
-<img width="417" height="738" alt="Screenshot 2025-10-20 201832" src="https://github.com/user-attachments/assets/8b765c6c-0422-4bba-b551-a1014fa7a323" />
+<img width="458" height="822" alt="Screenshot 2025-10-21 122032" src="https://github.com/user-attachments/assets/6095ea39-4acd-4576-a730-8d4be7153f4f" />
 <img width="455" height="800" alt="Screenshot 2025-10-20 172244" src="https://github.com/user-attachments/assets/524e76ed-55a0-47f7-91c6-80f6369d18af" />
 <img width="387" height="683" alt="Screenshot 2025-10-20 160049" src="https://github.com/user-attachments/assets/4dd99846-a333-43ef-8896-5b9269108dfe" />
 <img width="490" height="180" alt="Screenshot 2025-10-20 195219" src="https://github.com/user-attachments/assets/a2b31867-aaff-446d-978f-7fa58ecbcc61" />
