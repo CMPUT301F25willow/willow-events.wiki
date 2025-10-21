@@ -26,7 +26,7 @@
 <img width="354" height="667" alt="Screenshot 2025-10-20 230117" src="https://github.com/user-attachments/assets/3f4024b3-cc9f-40b3-81aa-bf927ca97a55" />
 <img width="342" height="661" alt="Screenshot 2025-10-20 230518" src="https://github.com/user-attachments/assets/05e59ad8-3e19-483b-840d-aa295ebc9fb3" />
 <h3> EVENT ENTRANTS PAGE </h3>
-<img width="417" height="738" alt="Screenshot 2025-10-20 201832" src="https://github.com/user-attachments/assets/8b765c6c-0422-4bba-b551-a1014fa7a323" />
+<img width="458" height="822" alt="Screenshot 2025-10-21 122032" src="https://github.com/user-attachments/assets/1949b014-3adf-4a68-81ca-908c2683f642" />
 <img width="455" height="800" alt="Screenshot 2025-10-20 172244" src="https://github.com/user-attachments/assets/524e76ed-55a0-47f7-91c6-80f6369d18af" />
 <img width="387" height="683" alt="Screenshot 2025-10-20 160049" src="https://github.com/user-attachments/assets/4dd99846-a333-43ef-8896-5b9269108dfe" />
 <img width="490" height="180" alt="Screenshot 2025-10-20 195219" src="https://github.com/user-attachments/assets/a2b31867-aaff-446d-978f-7fa58ecbcc61" />
@@ -36,7 +36,7 @@
 <img width="421" height="748" alt="Screenshot 2025-10-20 223338" src="https://github.com/user-attachments/assets/fe99c0b9-73e4-4bc1-9fca-5beea7be4642" />
 <img width="379" height="450" alt="Screenshot 2025-10-20 212415" src="https://github.com/user-attachments/assets/60669bfe-7cef-4b0c-9111-36b06ada0aff" />
 <img width="464" height="263" alt="Screenshot 2025-10-20 221011" src="https://github.com/user-attachments/assets/f0716932-ae4a-4705-9e79-a48966c3d283" />
-
-
 <h1> ADMIN USER </h1>
 <h3> HOME PAGE </h3>
+<img width="497" height="871" alt="Screenshot 2025-10-21 120133" src="https://github.com/user-attachments/assets/0423a029-394a-493e-b650-fbc1baa1e015" />
+<img width="488" height="861" alt="Screenshot 2025-10-21 122844" src="https://github.com/user-attachments/assets/75032049-d255-42b1-9ee1-0b6c49a0340f" />
