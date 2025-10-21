@@ -36,11 +36,16 @@
 <img width="395" height="697" alt="Screenshot 2025-10-21 121444" src="https://github.com/user-attachments/assets/f80f213c-ec9b-4878-bee6-34d101e9c011" />
 <h1> ORGANIZER </h1>
 <h3> HOME PAGE </h3>
+<body> <br>Once an organizer logs in this is the first thing they will see</br> </body>
 <img width="414" height="740" alt="Screenshot 2025-10-20 221730" src="https://github.com/user-attachments/assets/27e3fc10-f8e1-4610-ac53-8d934ac7c76d" />
+<body> <br>If they decide to create a new event, this is what they will see</br> </body>
 <img width="354" height="667" alt="Screenshot 2025-10-20 230117" src="https://github.com/user-attachments/assets/3f4024b3-cc9f-40b3-81aa-bf927ca97a55" />
+<body> <br>If they tap the checkbox on the geolocation requirement and waitlist size limit, this is what they will see</br> </body>
 <img width="342" height="661" alt="Screenshot 2025-10-20 230518" src="https://github.com/user-attachments/assets/05e59ad8-3e19-483b-840d-aa295ebc9fb3" />
 <h3> EVENT ENTRANTS PAGE </h3>
+<body> <br>If they click on an event, this is what they will see</br> </body>
 <img width="458" height="822" alt="Screenshot 2025-10-21 122032" src="https://github.com/user-attachments/assets/6095ea39-4acd-4576-a730-8d4be7153f4f" />
+<body> <br>If they decide to create a new event, this is what they will see</br> </body>
 <img width="455" height="800" alt="Screenshot 2025-10-20 172244" src="https://github.com/user-attachments/assets/524e76ed-55a0-47f7-91c6-80f6369d18af" />
 <img width="387" height="683" alt="Screenshot 2025-10-20 160049" src="https://github.com/user-attachments/assets/4dd99846-a333-43ef-8896-5b9269108dfe" />
 <img width="490" height="180" alt="Screenshot 2025-10-20 195219" src="https://github.com/user-attachments/assets/a2b31867-aaff-446d-978f-7fa58ecbcc61" />
