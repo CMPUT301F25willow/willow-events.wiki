@@ -30,7 +30,7 @@
 <h3> HOME PAGE </h3>
 <img width="359" height="633" alt="Screenshot 2025-10-20 021147" src="https://github.com/user-attachments/assets/a4ee592b-cdf6-4505-850b-42d2a2e7e2ae" />
 <h3> EVENT DETAILS PAGE </h3>
-<img width="425" height="755" alt="Screenshot 2025-10-20 161804" src="https://github.com/user-attachments/assets/20d894a4-cea0-4f9e-9243-5f47d3f11517" />
+<img width="417" height="738" alt="Screenshot 2025-10-20 201832" src="https://github.com/user-attachments/assets/8b765c6c-0422-4bba-b551-a1014fa7a323" />
 <img width="455" height="800" alt="Screenshot 2025-10-20 172244" src="https://github.com/user-attachments/assets/524e76ed-55a0-47f7-91c6-80f6369d18af" />
 <img width="387" height="683" alt="Screenshot 2025-10-20 160049" src="https://github.com/user-attachments/assets/4dd99846-a333-43ef-8896-5b9269108dfe" />
 <img width="985" height="359" alt="Screenshot 2025-10-20 195219" src="https://github.com/user-attachments/assets/a2b31867-aaff-446d-978f-7fa58ecbcc61" />
