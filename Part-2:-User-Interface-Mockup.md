@@ -1,20 +1,23 @@
 [Original images](https://www.canva.com/design/DAG2PgZ3758/_w2p1uWGF_o7UZ5ZFK6CbQ/edit)
-<body> only visible with email permissions </body>
+<body>Only visible with email permissions </body>
 <h1> LOGIN </h1>
-<body> When a user opens the app they are directed to this screen <br> </body>
+<body>When a user opens the app they are directed to this screen <br> </body>
 <img width="422" height="754" alt="Screenshot 2025-10-20 133935" src="https://github.com/user-attachments/assets/57101318-9ee4-4409-8f43-2e16fc37b791" />
-<body> <br> When a user selects login they are directed here, where they can enter a user name and password or login using their phone ID<br> </body>
+<body> <br>When a user selects login they are directed here, where they can enter a user name and password or login using their phone ID<br> </body>
 <img width="387" height="697" alt="Screenshot 2025-10-21 121144" src="https://github.com/user-attachments/assets/34f4fbe1-18d2-46e8-a07b-1dffe53fb8cf" />
-<body> <br> When a user selects sign up they are directed here, where they can enter a user name and password or sign up using their phone ID<br> </body>
+<body> <br>When a user selects sign up they are directed here, where they can enter a user name and password or sign up using their phone ID<br> </body>
 <img width="387" height="696" alt="Screenshot 2025-10-21 121226" src="https://github.com/user-attachments/assets/76e72625-6124-42b9-8569-64081d476469" />
-<body> <br> If a user fails to login they are redirected to the initial screen with an error banner indicating what went wrong<br> </body>
+<body> <br>If a user fails to login they are redirected to the initial screen with an error banner indicating what went wrong<br> </body>
 <img width="422" height="747" alt="Screenshot 2025-10-20 134017" src="https://github.com/user-attachments/assets/f9e0400e-c621-4c8f-b917-45abd15696f2" />
 <h1> STANDARD USER </h1>
 <h3> HOME PAGE </h3>
+<body> <br>Once a user logs in they are redirected to this home page<br> </body>
 <img width="509" height="901" alt="Screenshot 2025-10-19 092841" src="https://github.com/user-attachments/assets/f96e856b-c4a4-4415-8a85-d63ced6df44b" />
 <h3> MODIFYING USER PROFILE </h3>
-<img width="519" height="923" alt="Screenshot 2025-10-20 101200" src="https://github.com/user-attachments/assets/27271d13-78d6-46a4-bb0f-134d5941897a" />
+<body> <br>If a user clicks on the profile icon, a pop up appears allowing them to see their profile information<br> </body>
 <img width="521" height="921" alt="Screenshot 2025-10-20 101125" src="https://github.com/user-attachments/assets/398a4da5-7004-4b9d-96a5-af83fc1f3790" />
+<body> <br>If a user then clicks on the pencil icon they can modify their profile information<br> </body>
+<img width="519" height="923" alt="Screenshot 2025-10-20 101200" src="https://github.com/user-attachments/assets/27271d13-78d6-46a4-bb0f-134d5941897a" />
 <h3> FILTERING RESULTS AND MODIFYING NOTIFICATION SETTINGS</h3>
 <img width="521" height="912" alt="Screenshot 2025-10-20 101234" src="https://github.com/user-attachments/assets/46a508c3-a3b7-4b21-b04e-f8c844d47845" />
 <img width="526" height="929" alt="Screenshot 2025-10-20 101215" src="https://github.com/user-attachments/assets/df906d4d-a368-431e-b6c2-f9245f285d99" />
