@@ -64,9 +64,13 @@
 <img width="464" height="263" alt="Screenshot 2025-10-20 221011" src="https://github.com/user-attachments/assets/f0716932-ae4a-4705-9e79-a48966c3d283" />
 <h1> ADMIN USER </h1>
 <h3> HOME PAGE </h3>
+<body> <br>When an admin logs in, this is what they will see<br> </bosy>
 <img width="497" height="871" alt="Screenshot 2025-10-21 120133" src="https://github.com/user-attachments/assets/9428cf49-f226-4bcd-a7d4-7edc77e51ad1" />
+<body> <br>If they click on an event, this is what they will see<br> </bosy>
 <img width="488" height="861" alt="Screenshot 2025-10-21 122844" src="https://github.com/user-attachments/assets/0a96dc31-fe3d-40be-ad19-b94cb46e0c4c" />
+<body> <br>If they instead click on profiles at the top, this is what they will see<br> </bosy>
 <img width="462" height="811" alt="Screenshot 2025-10-21 134805" src="https://github.com/user-attachments/assets/eb3d7716-57f2-4cc2-9c67-8ee99d7463ca" />
+<body> <br>If they click on images, this is what they will see<br> </bosy>
 <img width="467" height="827" alt="Screenshot 2025-10-21 130459" src="https://github.com/user-attachments/assets/c0110f64-d25e-45b8-9af8-99913ce5d70d" />
 
 <h1> FLOWCHART </h1>
