@@ -26,6 +26,8 @@
 <h3> EVENT DETAILS PAGE </h3>
 <body> <br>If a user selects an event they are directed to the event page, if they joined the event and were chosen to participate this is what they will see<br> </body>
 <img width="389" height="693" alt="Screenshot 2025-10-21 121323" src="https://github.com/user-attachments/assets/8c624a84-6258-4662-8ea6-b95fac9e75cb" />
+<body> <br>If they were invited and accepted the invitation this is what they will see<br> </body>
+<img width="451" height="800" alt="Screenshot 2025-10-21 145732" src="https://github.com/user-attachments/assets/96a165de-6922-42aa-b150-a7c3712e9aaa" />
 <body> <br>If they joined the event but the participants haven't been chosen this is what they will see<br> </body>
 <img width="386" height="690" alt="Screenshot 2025-10-21 121339" src="https://github.com/user-attachments/assets/114b408d-d457-431d-a333-f2eff4d5377d" />
 <body> <br>If they joined the event and weren't chosen to participate this is what they will see<br> </body>
