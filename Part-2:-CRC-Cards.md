@@ -3,7 +3,7 @@
 | Responsibility | Collaborators |
 | :--- | :--- |
 | Gives user the login ability by displaying fields to enter username and password | UserProfileController |
-| Button option for user to be identification via device instead of username and password. | User |
+| Button option for user to be identification via device instead of username and password. |  |
 | Gives user the sign up ability by displaying fillable fields in which one can enter information such as name and email | |
 | User selects whether or not they want to sign up as an organizer or as a standard user (entrant) | |
 
@@ -11,7 +11,7 @@
 | Responsibility | Collaborators |
 | :--- | :--- |
 | Store user profile details such as username and password | UserProfileController |
-| Provide user profile details on request | User |
+| Provide user profile details on request | UserProfile |
 
 ### UserProfile
 | Responsibility   |  Collaborators |
