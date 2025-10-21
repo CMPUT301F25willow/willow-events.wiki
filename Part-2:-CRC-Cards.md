@@ -95,8 +95,9 @@
 | :---             | :---           |
 |Display clickable button to go to UserProfileView|Organizer|
 |Display option to create event via EventCreationView as a popup in this view|UserProfileView|
-|Scrollable and clickable list of this.organizer created events|EventCreationView|
+|Scrollable and clickable list of this.organizer created events to modify|EventCreationView|
 ||CreatedEventList|
+||EventModificationView|
 
 ## EVENTS
 ### EventCreationView
@@ -115,6 +116,8 @@
 | :---             | :---           |
 | Display option for organizer to update the event poster|Organizer|
 | Display fields for organizer to modify waitlist and event capacity|EventController|
+| Display clickable option to go back to MainOrganizerView| MainOrganizerView|
+| Display clickable option to go to WaitlistView which contains more options|WaitListView|
 
 ### EventEntrantView
 | Responsibility   |  Collaborators |
@@ -270,6 +273,14 @@
 | :---             | :---           |
 |Allows entrant to sign up OR leave the waitlist |Entrant|
 || WaitlistController |
+
+### WaitListView
+| Responsibility   |  Collaborators |
+| :---             | :---           |
+|Clickable option to go back to MainOrganizerView page|MainOrganizerView|
+|Clickable option to go to EventModificationView page|EventModificationView|
+|Display clickable options to view waitinglist, invitedlist, enrolled lsit, cancelledlist|WaitingList|
+|Display option to send notifications to one of the above lists|NotificationController|
 
 ## ADMINISTRATOR
 
