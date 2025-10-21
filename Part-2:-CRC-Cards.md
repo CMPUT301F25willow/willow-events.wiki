@@ -90,7 +90,7 @@
 | Display button to view notifications||
 | Display button to filter events -> Display categories of events||
 
-###MainEntrantController
+### MainEntrantController
 | Responsibility   |  Collaborators |
 | :---             | :---           |
 |Scrollable Event List (all types) is clickable and changes view to eventEntrantView|Entrant|
@@ -120,10 +120,12 @@
 | Responsibility   |  Collaborators |
 | :---             | :---           |
 | Display event poster |Event|
-| Display event name and registration period |Entrant|
+| Display event name, registration period, details, selection process |Entrant|
 | Display whether or not event is closed |EventController|
-| Display option to join waitlinglist ||
-| Display options for user to register for event if not closed ||
+| Display option to join or leave waitlinglist |MainEntrantView|
+| Display options for user to register for event if not closed |EventRegistrationActivity|
+|Display option to exit back to MainEntrantView|||
+| Display options for user to accept or decline invitation to event||
 
 ### EventOrganizerActivity
 | Responsibility   |  Collaborators |
@@ -140,6 +142,7 @@
 | Display option for user to sign up for event |EventController|
 | Display option for user to sign up for waitlist if event is full but waitlist is available |Entrant|
 | Displays buttons for entrant to sign up for OR leave the event if user is already registered in event ||
+
 ### EventDB
 | Responsibility   |  Collaborators |
 | :---             | :---           |
