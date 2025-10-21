@@ -180,6 +180,35 @@
 | Display all entrants that are on the waitling list and give option to send notification | |
 | Organizer can select specific entrant to receive a particular notification ||
 
+###EventHistoryList
+| Responsibility   |  Collaborators |
+| :---             | :---           |
+|stores events an entrant has joined in |Entrant|
+| |event|
+
+###AllEventList
+| Responsibility   |  Collaborators |
+| :---             | :---           |
+|stores all created events |Event|
+| |EventController|
+
+###AvailableEventList
+| Responsibility   |  Collaborators |
+| :---             | :---           |
+|stores events that are not full |Event|
+| |Waitlist|
+| |EventDB|
+
+###FilteredEventList
+| Responsibility   |  Collaborators |
+| :---             | :---           |
+|contains events based on given parameters/keywords |Event|
+| |EventDB|
+
+###FilterEventController
+|Ability to give keyword to then add or remove events to the FilteredEventList|FilteredEventList|
+||MainEntrantView|
+
 ## WAITLISTS
 
 ### ManageWaitlistActivity
