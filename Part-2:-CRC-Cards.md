@@ -87,7 +87,7 @@
 | Display clickable button to view events (not participating)|AllEventList|
 | Display clickable button to view all events regardless of participation|EventHistoryList|
 | Display clickable button to go to entrant profile details |AvailableEventList|
-| Display clickable button to view notifications|UserProfileView|
+| Display clickable button to view notifications through scrollable popup|UserProfileView|
 | Display clickable button to filter events -> Display categories of events||
 
 ### MainOrganizerView
