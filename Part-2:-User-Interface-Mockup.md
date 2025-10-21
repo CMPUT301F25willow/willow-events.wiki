@@ -36,11 +36,9 @@
 <img width="395" height="697" alt="Screenshot 2025-10-21 121444" src="https://github.com/user-attachments/assets/f80f213c-ec9b-4878-bee6-34d101e9c011" />
 <h1> ORGANIZER </h1>
 <h3> HOME PAGE </h3>
-<body> <br>Once an organizer logs in this is the first thing they will see
-</br> </body>
+<body> <br>Once an organizer logs in this is the first thing they will see</br> </body>
 <img width="414" height="740" alt="Screenshot 2025-10-20 221730" src="https://github.com/user-attachments/assets/27e3fc10-f8e1-4610-ac53-8d934ac7c76d" />
-<body> <br>If they decide to create a new event, this is what they will see
-</br> </body>
+<body> <br>If they decide to create a new event, this is what they will see</br> </body>
 <img width="354" height="667" alt="Screenshot 2025-10-20 230117" src="https://github.com/user-attachments/assets/3f4024b3-cc9f-40b3-81aa-bf927ca97a55" />
 <body> <br>If they tap the checkbox on the geolocation requirement and waitlist size limit, this is what they will see</br> </body>
 <img width="342" height="661" alt="Screenshot 2025-10-20 230518" src="https://github.com/user-attachments/assets/05e59ad8-3e19-483b-840d-aa295ebc9fb3" />
@@ -56,9 +54,13 @@
 <body> <br>If they click "send notification" under "waitlist", this is what they will see</br> </body>
 <img width="512" height="279" alt="Screenshot 2025-10-20 174528" src="https://github.com/user-attachments/assets/92a1d4ee-09f1-4d47-8da4-2fe9d02d7e01" />
 <h3> EVENT INFO PAGE </h3>
+<body> <br>If they are viewing an event and click "info" at the top, this is what they will see</br> </body>
 <img width="421" height="752" alt="Screenshot 2025-10-20 223210" src="https://github.com/user-attachments/assets/bd3b7f92-83a1-4f59-a37b-3f42cc6718f2" />
+<body> <br>If they enable geolocation requirement by clicking the checkbox, this is what they will see</br> </body>
 <img width="421" height="748" alt="Screenshot 2025-10-20 223338" src="https://github.com/user-attachments/assets/fe99c0b9-73e4-4bc1-9fca-5beea7be4642" />
+<body> <br>If they click "show QR code", this is what they will see</br> </body>
 <img width="379" height="450" alt="Screenshot 2025-10-20 212415" src="https://github.com/user-attachments/assets/60669bfe-7cef-4b0c-9111-36b06ada0aff" />
+<body> <br>From viewing an event, if they click the pencil on the  second bar from the top, this is what they will see</br> </body>
 <img width="464" height="263" alt="Screenshot 2025-10-20 221011" src="https://github.com/user-attachments/assets/f0716932-ae4a-4705-9e79-a48966c3d283" />
 
 
