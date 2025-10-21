@@ -196,7 +196,7 @@
 | Display all entrants that are on the waitling list and give option to send notification | WaitingListView|
 | Organizer can select specific entrant to receive a particular notification ||
 
-###EventHistoryList
+### EventHistoryList
 | Responsibility   |  Collaborators |
 | :---             | :---           |
 |stores events an entrant has joined in |Entrant|
