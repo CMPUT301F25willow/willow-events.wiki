@@ -94,7 +94,7 @@
 | Responsibility   |  Collaborators |
 | :---             | :---           |
 |Display clickable button to go to UserProfileView|Organizer|
-|Display option to create event via EventCreationView|UserProfileView|
+|Display option to create event via EventCreationView as a popup in this view|UserProfileView|
 |Scrollable and clickable list of this.organizer created events|EventCreationView|
 ||CreatedEventList|
 
@@ -106,6 +106,9 @@
 | Sets registration period |Waitlist | 
 | Button to optionally enalble/disable geolocation requirement |Event|
 | Button to optionally limit entrant capacity for both waitlist and event| EventController |
+| When created, is added to CreatedEventList of this.organizer and AllEventList|CreatedEventList|
+||AllEventList|
+||MainOrganizerView|
 
 ### EventModificationView
 | Responsibility   |  Collaborators |
