@@ -208,20 +208,20 @@
 |List of events created by an organizer|Organizer|
 ||Event|
 
-###AllEventList
+### AllEventList
 | Responsibility   |  Collaborators |
 | :---             | :---           |
 |stores all created events |Event|
 | |EventController|
 
-###AvailableEventList
+### AvailableEventList
 | Responsibility   |  Collaborators |
 | :---             | :---           |
 |stores events that are not full |Event|
 | |Waitlist|
 | |EventDB|
 
-###FilteredEventList
+### FilteredEventList
 | Responsibility   |  Collaborators |
 | :---             | :---           |
 |contains events based on given parameters/keywords |Event|
