@@ -19,12 +19,18 @@
 <body> <br>If a user then clicks on the pencil icon they can modify their profile information<br> </body>
 <img width="519" height="923" alt="Screenshot 2025-10-20 101200" src="https://github.com/user-attachments/assets/27271d13-78d6-46a4-bb0f-134d5941897a" />
 <h3> FILTERING RESULTS AND MODIFYING NOTIFICATION SETTINGS</h3>
+<body> <br>If a user clicks the filter button a filter pop up appears allowing them to modify a variety of settings to adjust which events they see<br> </body>
 <img width="521" height="912" alt="Screenshot 2025-10-20 101234" src="https://github.com/user-attachments/assets/46a508c3-a3b7-4b21-b04e-f8c844d47845" />
+<body> <br>If a user clicks on the notifications button they are able to modify their notification setting<br> </body>
 <img width="526" height="929" alt="Screenshot 2025-10-20 101215" src="https://github.com/user-attachments/assets/df906d4d-a368-431e-b6c2-f9245f285d99" />
 <h3> EVENT DETAILS PAGE </h3>
+<body> <br>If a user selects an event they are directed to the event page, if they joined the event and were chosen to participate this is what they will see<br> </body>
 <img width="389" height="693" alt="Screenshot 2025-10-21 121323" src="https://github.com/user-attachments/assets/8c624a84-6258-4662-8ea6-b95fac9e75cb" />
+<body> <br>If they joined the event but the participants haven't been chosen this is what they will see<br> </body>
 <img width="386" height="690" alt="Screenshot 2025-10-21 121339" src="https://github.com/user-attachments/assets/114b408d-d457-431d-a333-f2eff4d5377d" />
+<body> <br>If they joined the event and weren't chosen to participate this is what they will see<br> </body>
 <img width="390" height="694" alt="Screenshot 2025-10-21 121355" src="https://github.com/user-attachments/assets/75ec17f7-9143-4bb4-b839-19cb22139701" />
+<body> <br>If they have not joined the event this is what they will see<br> </body>
 <img width="395" height="697" alt="Screenshot 2025-10-21 121444" src="https://github.com/user-attachments/assets/f80f213c-ec9b-4878-bee6-34d101e9c011" />
 <h1> ORGANIZER </h1>
 <h3> HOME PAGE </h3>
