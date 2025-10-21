@@ -20,6 +20,7 @@
 <img width="386" height="690" alt="Screenshot 2025-10-21 121339" src="https://github.com/user-attachments/assets/114b408d-d457-431d-a333-f2eff4d5377d" />
 <img width="390" height="694" alt="Screenshot 2025-10-21 121355" src="https://github.com/user-attachments/assets/75ec17f7-9143-4bb4-b839-19cb22139701" />
 <img width="395" height="697" alt="Screenshot 2025-10-21 121444" src="https://github.com/user-attachments/assets/f80f213c-ec9b-4878-bee6-34d101e9c011" />
+<img width="451" height="800" alt="Screenshot 2025-10-21 145732" src="https://github.com/user-attachments/assets/a86df0a1-44bf-4fbd-b481-3aee53d39473" />
 <h1> ORGANIZER </h1>
 <h3> HOME PAGE </h3>
 <img width="414" height="740" alt="Screenshot 2025-10-20 221730" src="https://github.com/user-attachments/assets/27e3fc10-f8e1-4610-ac53-8d934ac7c76d" />
