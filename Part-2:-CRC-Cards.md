@@ -41,7 +41,8 @@
 | Display text to view on speciic fields such as name, email, preferences and location | UserProfileController |
 | Display fields to modify on speciic fields such as name, email, preferences and location | UserProfile |
 | Button to give user option to delete profile | NotificationController |
-| Buttons/checkboxes to subsrcibe or opt-out for notifications from organizers and/or administrator| |
+| Buttons/checkboxes to subsrcibe or opt-out for notifications from organizers and/or administrator|MainEntrantView|
+| Button to return to menu page based on whether user is entrant, organizer or admin|MainOrganizerView|
 
 ## USER TYPES
 
@@ -81,13 +82,24 @@
 ### MainEntrantView
 | Responsibility   |  Collaborators |
 | :---             | :---           |
-| Display scrollable event list with details (image, name, date) |Event|
+| Display scrollable event list with details for each (image, name, date) |Event|
 | Display button to view event history |Entrant|
-| Display button to view events (not participating)|EventDB|
-| Display button to view all events regardless of participation||
-| Display button to go to profile details ||
+| Display button to view events (not participating)|AllEventList|
+| Display button to view all events regardless of participation|EventHistoryList|
+| Display button to go to entrant profile details |AvailableEventList|
 | Display button to view notifications||
 | Display button to filter events -> Display categories of events||
+
+###MainEntrantController
+| Responsibility   |  Collaborators |
+| :---             | :---           |
+|Scrollable Event List (all types) is clickable and changes view to eventEntrantView|Entrant|
+|Clickable button to change current event list to event history list |UserProfileView|
+|Clickable button to change current event list to available event list|EventDB|
+|Clickable button to change current event list to all events |UserProfileView|
+|Clickable button to filter event list by category||
+|Clickable notification button to view notifications ||
+|Clickable profile button to change to UserProfileView||
 
 ## EVENTS
 ### EventCreationView
