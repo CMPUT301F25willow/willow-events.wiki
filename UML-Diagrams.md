@@ -2,7 +2,7 @@ Still work in progress
 
 <img width="1387" height="800" alt="image" src="https://github.com/user-attachments/assets/fde30075-e6e0-4852-9ce1-1b17bede7a2d" />
 
-<img width="1398" height="800" alt="image" src="https://github.com/user-attachments/assets/c2597440-9146-41ba-8e91-1fd2ede64e96" />
+<img width="1398" height="750" alt="image" src="https://github.com/user-attachments/assets/c2597440-9146-41ba-8e91-1fd2ede64e96" />
 
 <img width="955" height="683" alt="image" src="https://github.com/user-attachments/assets/81e122db-e415-420d-ac17-74389be54da2" />
 
