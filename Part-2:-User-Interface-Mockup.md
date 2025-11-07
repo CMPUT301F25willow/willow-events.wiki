@@ -74,6 +74,11 @@
 <img width="467" height="827" alt="Screenshot 2025-10-21 130459" src="https://github.com/user-attachments/assets/c0110f64-d25e-45b8-9af8-99913ce5d70d" />
 
 <h1> FLOWCHART </h1>
+## Updated Flowchart based on current code
+[CMPUT 301Layout.pdf](https://github.com/user-attachments/files/23427025/CMPUT.301Layout.pdf)
+
+
+## Old flowchart to be referenced
 <img width="843" height="1067" alt="willow-storyboard-flowchart" src="https://github.com/user-attachments/assets/3677b379-1d4e-43f7-bfba-8d3a2b350fea" />
 
 
