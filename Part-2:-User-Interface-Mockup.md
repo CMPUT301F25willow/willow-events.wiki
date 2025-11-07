@@ -76,7 +76,7 @@
 <h1> FLOWCHART </h1>
 ## Updated Flowchart based on current code
 
-<img width="4032" height="3648" alt="image" src="https://github.com/user-attachments/files/23427025/CMPUT.301Layout.pdf"/>
+<img width="1024" height="931" alt="1762558031509-4d57496e-b13d-4372-a115-ba3ec872ec78301Layout_1" src="https://github.com/user-attachments/assets/8700a5c2-385d-4316-93cc-e44fe5ddc616" />
 
 
 ## Old flowchart to be referenced
