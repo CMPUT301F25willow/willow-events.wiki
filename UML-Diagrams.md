@@ -1,12 +1,6 @@
-**NOT PART OF PART 2 OF PROJECT**
+Still work in progress
 
-All Work-In-Progress
-
-All Subject to change
-
-Google Slides Original: https://docs.google.com/presentation/d/1AP2lJXO8T1e6r_cn1X7sdPhyaMoChqqAITjFuCcdRJk/edit?usp=sharing
-
-<img width="950" height="949" alt="image" src="https://github.com/user-attachments/assets/eaff40e2-5821-4d59-845e-43c50c8123dd" />
+<img width="1387" height="1095" alt="image" src="https://github.com/user-attachments/assets/fde30075-e6e0-4852-9ce1-1b17bede7a2d" />
 
 <img width="954" height="950" alt="image" src="https://github.com/user-attachments/assets/75005faf-99f4-4d70-b454-5e2f94e7439d" />
 
