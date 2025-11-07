@@ -1,6 +1,6 @@
 Still work in progress
 
-<img width="1387" height="950" alt="image" src="https://github.com/user-attachments/assets/fde30075-e6e0-4852-9ce1-1b17bede7a2d" />
+<img width="1387" height="900" alt="image" src="https://github.com/user-attachments/assets/fde30075-e6e0-4852-9ce1-1b17bede7a2d" />
 
 <img width="954" height="950" alt="image" src="https://github.com/user-attachments/assets/75005faf-99f4-4d70-b454-5e2f94e7439d" />
 
