@@ -74,6 +74,7 @@
 <img width="467" height="827" alt="Screenshot 2025-10-21 130459" src="https://github.com/user-attachments/assets/c0110f64-d25e-45b8-9af8-99913ce5d70d" />
 
 <h1> FLOWCHART </h1>
+
 ## Updated Flowchart based on current code
 
 <img width="1024" height="931" alt="1762558031509-4d57496e-b13d-4372-a115-ba3ec872ec78301Layout_1" src="https://github.com/user-attachments/assets/8700a5c2-385d-4316-93cc-e44fe5ddc616" />
