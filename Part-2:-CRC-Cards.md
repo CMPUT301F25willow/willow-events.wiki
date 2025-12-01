@@ -1,3 +1,18 @@
+Use this as ref please no time laptop almost dead
+[Project CRC cards.txt](https://github.com/user-attachments/files/23867533/Project.CRC.cards.txt)
+
+
+## ADMIN
+### AdminHomeView
+| Responsibility | Collaborators |
+| :--- | :--- |
+|Browse all and delete events| NotificationArrayAdapter|
+|Browse all and delete Users| Notification Controller, EventController|
+|Browse all and delete event poster images| Admin, Event, SUer|
+|Switch page to ProfileView | Notification, ProfileView, Image|
+
+# Old CRC
+
 ## USER PROFILES
 ### RegisterUserView
 | Responsibility | Collaborators |
