@@ -1,6 +1,6 @@
 
 It's so bad
-<img width="1955" height="800" alt="image" src="https://github.com/user-attachments/assets/ee299a1c-6c7e-4681-a6eb-c71f743a2f66" />
+<img width="1955" height="700" alt="image" src="https://github.com/user-attachments/assets/ee299a1c-6c7e-4681-a6eb-c71f743a2f66" />
 
 
 Old
