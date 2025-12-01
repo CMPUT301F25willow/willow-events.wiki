@@ -77,7 +77,7 @@
 
 ## Updated Flowchart based on current code
 
-<img width="1142" height="1076" alt="image" src="https://github.com/user-attachments/assets/0b41b3a2-d2f3-4033-9241-660b92152f4a" />
+<img width="1142" height="900" alt="image" src="https://github.com/user-attachments/assets/0b41b3a2-d2f3-4033-9241-660b92152f4a" />
 
 <img width="1024" height="931" alt="1762558031509-4d57496e-b13d-4372-a115-ba3ec872ec78301Layout_1" src="https://github.com/user-attachments/assets/8700a5c2-385d-4316-93cc-e44fe5ddc616" />
 
