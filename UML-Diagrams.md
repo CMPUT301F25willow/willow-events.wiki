@@ -1,4 +1,10 @@
-Still work in progress
+
+It's so bad
+<img width="1975" height="1009" alt="image" src="https://github.com/user-attachments/assets/3ef88bb2-5bcb-4258-9388-3c0e2a02a41d" />
+
+
+Old
+
 
 <img width="1387" height="800" alt="image" src="https://github.com/user-attachments/assets/fde30075-e6e0-4852-9ce1-1b17bede7a2d" />
 
